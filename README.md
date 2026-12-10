@@ -4,19 +4,21 @@ Technical Writer with **7+ years of experience** in software & SaaS documentatio
 
 This repository is a portfolio of writing samples, templates, and showcase my work across API docs, user guides, and structured authoring (DITA XML).
 
-📍 Bengaluru, India | 🌐 [LinkedIn](https://www.linkedin.com/in/deepak-kumar-j-95917d9265/) | ✉️ itsdeepu96@gmail.com
+📍 Bengaluru, India | 🌐 [LinkedIn](https://www.linkedin.com/in/deepak-kumar-j-tw/) | ✉️ itsdeepu96@gmail.com
 
 ---
 
 ## Tools & Skills
 
-- **Authoring Tools:** MadCap Flare, Arbortext, Epic Editor, Visual Studio
-- **Markup Languages:** DITA XML, Markdown, HTML5
-- **API Documentation Tools:** Postman
-- **Collaboration Tools:** Polarion, Jira
-- **Version Control:** Git, MadCap Central
-- **Styling:** CSS (Basic)
-- **AI-Assisted Workflows:** Custom Claude AI agents for technical drafting & style-guide audits
+- **Hardware-Software & Systems Documentation:** Hardware-software connection diagrams, device schematics, Linux-based systems, user guides, service manuals, release notes
+- **Structured Authoring & Information Architecture:** DITA, DITA Information Architecture, XML, topic-based authoring, content reuse, information modelling, content governance, writing standards, knowledge base management
+- **Docs-as-Code:** Git, GitLab, Markdown, MkDocs, CI/CD pipelines, HTML5, CSS
+- **AI-Assisted Documentation:** Claude AI agents, AI-assisted drafting and review workflows, Playwright MCP, documentation automation
+- **API Documentation:** Postman, request and response examples, authentication
+- **Authoring Tools:** MadCap Flare, MadCap Central, Arbortext, Epic Editor, Visual Studio Code
+- **Process & Collaboration:** Polarion, Jira, Agile/Scrum, DDLC, cross-functional global collaboration (India & Germany)
+- **Design Tools:** Affinity Designer, Adobe Illustrator
+
 
 ---
 
@@ -25,7 +27,6 @@ This repository is a portfolio of writing samples, templates, and showcase my wo
 | Type | Description | Link |
 |------|-------------|------|
 | SaaS User Guide | End-user guide for a cloud-based SaaS dashboard | [View Sample](./user-guides/saas-dashboard-user-guide.md) |
-| API Reference | REST API documentation with endpoints and examples | [View Sample](./api-documentation/sample-rest-api-reference.md) |
 | DITA-based Module | Modular, reusable content sample following DITA best practices | [View Sample](./dita-samples/modular-content-sample.dita) |
 | HTML5 Conversion | Static PDF converted into interactive HTML5 documentation | [View Sample](./html5-conversion/pdf-to-html5-sample.html) |
 | Style Guide | Global content style guide used to standardize documentation | [View Sample](./style-guides/content-style-guide.md) |
