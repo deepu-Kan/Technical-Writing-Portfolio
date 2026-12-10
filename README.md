@@ -1,6 +1,6 @@
 # Hi, I'm Deepak Kumar J
 
-Technical Writer with **7+ years of experience** in software & SaaS documentation, structured content authoring, and cloud-based product knowledge. I specialize in turning complex system architectures into clear, user-focused documentation — with proven results in reducing support escalations and improving self-service clarity.
+Technical Writer with **8+ years of experience** in software & SaaS documentation, structured content authoring, and cloud-based product knowledge. I specialize in turning complex system architectures into clear, user-focused documentation — with proven results in reducing support escalations and improving self-service clarity.
 
 This repository is a portfolio of writing samples, templates, and showcase my work across API docs, user guides, and structured authoring (DITA XML).
 
